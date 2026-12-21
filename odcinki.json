@@ -1,0 +1,38 @@
+{
+  "podcast": {
+    "title": "Echo Tygodnia",
+    "base_url": "https://pavoncella.github.io/Podcast/",
+    "language": "pl",
+    "author": "Echo Tygodnia",
+    "owner_name": "Aleksander Czajka",
+    "owner_email": "",
+    "description": "Echo Tygodnia to krótki podcast o tym, co ważne, bez zbędnego lania wody. W poniedziałki gry i rozrywka, we wtorki i piątki biznes i polityka (z Polski i ze świata), w czwartki technologie i AI. Długość zależy od tego, ile ciekawego się wydarzyło. Odcinki przygotowuje sztuczna inteligencja, głos jest syntetyczny, a źródła każdego tematu są w opisie odcinka.",
+    "categories": [["News", "Tech News"], ["Leisure", "Video Games"]],
+    "cover": "cover.jpg"
+  },
+  "episodes": [
+    {
+      "id": "2026-12-21-gry-i-rozrywka",
+      "number": 1,
+      "category": "Gry i rozrywka",
+      "title": "Dunesday, darmowe Path of Exile 2 i Lady Gaga w Wiedźminie 4",
+      "date": "2026-12-21T07:00:00+01:00",
+      "file": "odcinki/2026-12-21-gry-i-rozrywka.mp3",
+      "bytes": 2931191,
+      "duration": 183,
+      "summary": "Rekordowy weekend w kinach przy chłodnych recenzjach Avengers: Doomsday, prawie milion graczy naraz w darmowym Path of Exile 2, Steam Replay 2026 pokazuje, że gramy głównie w starsze gry, nowy zwiastun Wiedźmina 4, osiem nagród dla GTA VI na The Game Awards i wtorkowy pokaz filmu o Zeldzie.",
+      "sources": [
+        ["Gulf News: Avengers: Doomsday box office silences the fatigue talk", "https://gulfnews.com/entertainment/avengers-doomsday-box-office-silences-the-fatigue-talk-1.500788165"],
+        ["Landmark Cinemas: Avengers: Doomsday storms box office as 'Dunesday' threatens to eclipse Barbenheimer", "https://www.landmarkcinemas.com/movie-news/avengers-doomsday-storms-box-office-as-dunesday-threatens-to-eclipse-barbenheimer"],
+        ["IBTimes UK: Path of Exile 2 Hits 958,000 Concurrent Players", "https://www.ibtimes.co.uk/path-exile-2-reaches-958000-players-free-play-launch-1838692"],
+        ["Kotaku: Time spent playing new games on Steam dropped for the third year in a row", "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487"],
+        ["Notebookcheck: Steam Replay 2026 is live as new games take just 10% of playtime", "https://notebookcheck.net/Steam-Replay-2026-is-live-as-new-games-take-just-10-of-playtime.1480923.0.html"],
+        ["GGRecon: Only 10% of Steam playtime in 2026 went on new games", "https://www.ggrecon.com/articles/steam-replay-2026-new-games-playtime/"],
+        ["LevelUp: The Witcher 4 Returns With a Spectacular Trailer", "https://www.levelup.com/en/news/the-witcher-4-returns-with-a-spectacular-trailer-featuring-ciri-geralt-of-rivia-and-lady-gaga-when-will-cdprs-rpg-be-released/"],
+        ["The Loadout: GTA 6 Wins Game of the Year and 8 Awards at The Game Awards 2026", "https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026"],
+        ["Red Bull: GTA 6 – PC release, GTA Online and everything you need to know", "https://www.redbull.com/qa-en/gta-6-release-guide"],
+        ["Game Informer: The first footage of the Legend of Zelda movie will premiere in a Nintendo Direct", "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"]
+      ]
+    }
+  ]
+}

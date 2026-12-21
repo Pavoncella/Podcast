@@ -1,0 +1,8 @@
+.elevenlabs_key
+*.key
+klucz*
+__pycache__/
+mix/
+seg*.txt
+seg*.mp3
+nseg
