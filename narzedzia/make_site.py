@@ -128,7 +128,6 @@ article h2{{font-weight:800;font-size:28px;line-height:1.15;margin:4px 0 8px}}
 audio{{width:100%;margin:8px 0}}
 details{{color:var(--muted);font-size:15px}} summary{{cursor:pointer}}
 a{{color:var(--lime)}}
-footer{{color:var(--muted);font-size:14px;margin-top:40px}}
 </style>
 </head>
 <body>
@@ -141,7 +140,7 @@ footer{{color:var(--muted);font-size:14px;margin-top:40px}}
     <a class="rss" href="feed.xml">Kanał RSS</a>
   </div>
 </header>
-{cards}<footer>{escape(P['ai_note'])}</footer>
+{cards}
 </main>
 </body>
 </html>
