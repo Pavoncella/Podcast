@@ -28,7 +28,7 @@ def ep_title(e):
 def ep_html(e):
     items = ''.join(f'<li><a href="{escape(u)}">{escape(t)}</a></li>' for t, u in e['sources'])
     return (f"<p>{escape(e['summary'])}</p><p><strong>Źródła:</strong></p><ul>{items}</ul>"
-            f"<p>Odcinek przygotowała sztuczna inteligencja, głos jest syntetyczny.</p>")
+            f"<p>{escape(P['ai_note'])}</p>")
 
 
 def cdata(s):
@@ -70,8 +70,8 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <link>{escape(BASE)}</link>
     <atom:link href="{escape(BASE)}feed.xml" rel="self" type="application/rss+xml"/>
     <language>{P['language']}</language>
-    <description>{escape(P['description'])}</description>
-    <itunes:summary>{escape(P['description'])}</itunes:summary>
+    <description>{escape(P['description'] + ' ' + P['ai_note'])}</description>
+    <itunes:summary>{escape(P['description'] + ' ' + P['ai_note'])}</itunes:summary>
     <itunes:author>{escape(P['author'])}</itunes:author>
 {owner}    <itunes:image href="{escape(BASE + P['cover'])}"/>
     <image><url>{escape(BASE + P['cover'])}</url><title>{escape(P['title'])}</title><link>{escape(BASE)}</link></image>
@@ -141,7 +141,7 @@ footer{{color:var(--muted);font-size:14px;margin-top:40px}}
     <a class="rss" href="feed.xml">Kanał RSS</a>
   </div>
 </header>
-{cards}<footer>Odcinki przygotowuje sztuczna inteligencja, głos jest syntetyczny.</footer>
+{cards}<footer>{escape(P['ai_note'])}</footer>
 </main>
 </body>
 </html>

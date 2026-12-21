@@ -1,7 +1,7 @@
 # Echo Tygodnia
 
 Podcast po polsku: w poniedziałki gry i rozrywka, we wtorki i piątki biznes i polityka, w czwartki technologie i AI.
-Odcinki przygotowuje sztuczna inteligencja, głos jest syntetyczny (ElevenLabs).
+Podcast powstaje z pomocą AI, głos lektora jest syntetyczny (ElevenLabs).
 
 - Strona: https://pavoncella.github.io/Podcast/
 - Kanał RSS (do Spotify, Apple Podcasts, YouTube): https://pavoncella.github.io/Podcast/feed.xml
