@@ -162,6 +162,95 @@
           "https://www.rmf24.pl/fakty/polska/news-cyberatak-na-strone-internetowa-polskich-sieci-elektroenerge,nIdn,1031321"
         ]
       ]
+    },
+    {
+      "id": "2026-12-24-technologie-i-ai",
+      "number": 3,
+      "category": "Technologie i AI",
+      "title": "Wysyp modeli AI, spór o badania i ustawa o chipach u Trumpa",
+      "date": "2026-12-24T06:00:00+01:00",
+      "file": "odcinki/2026-12-24-technologie-i-ai.mp3",
+      "bytes": 7364902,
+      "duration": 460,
+      "summary": "Google, Anthropic i OpenAI pokazały nowe modele, a ograniczenia w badaniach nad AI wywołały spór o konkurencję. Do tego AI w cyberbezpieczeństwie i fałszywe dodatki dla asystentów, ustawa o eksporcie chipów na biurku Trumpa, rekordowy kwartał Micronu i usunięty wpis Google o ruchu z wyszukiwarki.",
+      "sources": [
+        [
+          "Google: Introducing Gemini Helium",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        ],
+        [
+          "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6",
+          "https://www.anthropic.com/news/claude-opus-5-6"
+        ],
+        [
+          "TechCrunch: Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        ],
+        [
+          "TimesLIVE (Reuters): Anthropic expands Claude safeguards on AI research",
+          "https://www.timeslive.co.za/news/2026-12-19-anthropic-expands-claude-safeguards-on-ai-research/"
+        ],
+        [
+          "TNW: Anthropic faces antitrust questions over Claude's pretraining block",
+          "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun"
+        ],
+        [
+          "Digital Trends: GPT-Ada can build chips, robots and games, OpenAI just won't let you near it",
+          "https://digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it"
+        ],
+        [
+          "OpenAI: Introducing GPT-6.2 Cyber",
+          "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        ],
+        [
+          "The Hacker News: Nearly 5,000 fake AI agent skills flood skills.sh",
+          "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+        ],
+        [
+          "Vercel: Security bulletin, malicious agent skills listed on skills.sh",
+          "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+        ],
+        [
+          "Philadelphia Inquirer (AP): House passes bill to tighten AI export controls",
+          "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html"
+        ],
+        [
+          "Al Jazeera: US Senate passes chip export controls amid Nvidia scandal",
+          "https://aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+        ],
+        [
+          "TechCrunch: Nvidia's board told to testify publicly about chip smuggling next year",
+          "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        ],
+        [
+          "Gizmodo: Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+          "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425"
+        ],
+        [
+          "Axios: Trump warns China chip curbs could force trade war, hinting at veto",
+          "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+        ],
+        [
+          "Yahoo Finance: Trump says chip export bill will likely cause trade war (WSJ)",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html"
+        ],
+        [
+          "StockAnalysis: Micron revenue grows 366% to $63.6B and guides to $68B",
+          "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+        ],
+        [
+          "Constellation Research: Micron Technology's memory margins are your inflation headache",
+          "https://www.constellationr.com/insights/news/micron-technologys-memory-margins-are-your-inflation-headache"
+        ],
+        [
+          "The Motley Fool: Micron's record quarter wasn't enough",
+          "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/"
+        ],
+        [
+          "TechCrunch: Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines",
+          "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+        ]
+      ]
     }
   ]
 }

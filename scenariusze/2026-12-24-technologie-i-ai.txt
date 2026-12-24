@@ -1,0 +1,55 @@
+[DŻINGIEL OTWIERAJĄCY]
+
+Hej, tu Echo Tygodnia! Jest czwartek, więc technologie i AI. Dziś: przedświąteczny wysyp nowych modeli sztucznej inteligencji i spór o to, do czego wolno ich używać. Do tego sztuczna inteligencja w cyberbezpieczeństwie, ustawa o chipach na biurku Donalda Trumpa, rekordowy kwartał producenta pamięci Micron i wpis, który Google wolałby cofnąć. Lecimy!
+
+[PRZEJŚCIE]
+
+Zaczynamy od nowych modeli. Ostatni tydzień przed świętami przyniósł prawdziwy wysyp premier.
+
+Osiemnastego grudnia Google pokazał model Gemini Helium. To model nastawiony na szybkość i niskie koszty, do pracy na dużą skalę. Według Google jest tak samo inteligentny jak poprzedni model Hydrogen, a przy tym generuje o ponad czterdzieści procent mniej tak zwanych tokenów, czyli kawałków tekstu. Model trafił do aplikacji Gemini, także dla darmowych użytkowników, i do narzędzi dla programistów.
+
+W poniedziałek, dwudziestego pierwszego grudnia, Anthropic wypuścił nowe wersje swoich modeli Claude, czyli Opusa i Sonneta, z numerem pięć kropka sześć. Ceny się nie zmieniły. Firma podaje, że nowy Opus dokładniej sprawdza źródła i własną pracę oraz lepiej radzi sobie z zadaniami wizualnymi i przestrzennymi. Nowością jest też tworzenie edytowalnych modeli trójwymiarowych, które można przenieść do programów inżynierskich. Darmowi użytkownicy dostali nowego Sonneta jako model domyślny, a płatne plany do trzeciego stycznia mają podwojone limity.
+
+[PRZEJŚCIE]
+
+Premierze Anthropic towarzyszy spór. W piątek, osiemnastego grudnia, firma ogłosiła, że jej modele będą odmawiać pomocy w części badań nad sztuczną inteligencją. Chodzi o tak zwany pretrening, czyli pierwszy etap budowy dużych modeli językowych. W nowym Opusie takie prośby trafiają do starszej wersji modelu. Zwykłe programowanie i inne rodzaje uczenia maszynowego nie mają być blokowane.
+
+Anthropic tłumaczy, że chipy łatwo kontrolować, bo produkuje je niewiele fabryk. Pomysły na tańsze trenowanie modeli rozchodzą się natomiast szybko i nie da się ich cofnąć. Firma obawia się, że sztuczna inteligencja, która przyspiesza badania nad sztuczną inteligencją, może rozwijać się szybciej niż zabezpieczenia.
+
+Krytycy widzą to inaczej. Ekonomistka zajmująca się prawem konkurencji Cristina Caffarra nazwała tę politykę skandaliczną i uważa, że powinni się nią zająć regulatorzy. Krytycznie wypowiedzieli się też między innymi badacz Yann LeCun i Elon Musk. Zarzuty są takie, że pod hasłem bezpieczeństwa firma utrudnia życie konkurencji, bo własnych badaczy z ograniczeń zwolniła. Współzałożyciel Anthropic Jack Clark odpiera te zarzuty. Firma przyznaje jednak, że decyzja jest niepopularna i zirytowała część klientów.
+
+Ostrożny jest też OpenAI. W ramach nowego programu Voyager firma udostępnia swój najmocniejszy model, nazwany Ada, tylko wybranym partnerom. Wśród nich są Shopify i twórcy gier z Epic Games. Według OpenAI model potrafi na przykład zaprojektować procesor, na którym w symulacji uruchamia się system Linux. Firma ocenia jednak ryzyko nadużycia go w cyberbezpieczeństwie jako krytyczne i dlatego zaczyna od wąskiego grona.
+
+[PRZEJŚCIE]
+
+Zostajemy przy bezpieczeństwie, ale tym razem w sieci. Także dwudziestego pierwszego grudnia OpenAI udostępnił specjalną wersję swojego modelu do cyberbezpieczeństwa. Ma ona wyszukiwać luki w oprogramowaniu, przygotowywać poprawki i sprawdzać, czy te poprawki działają. Dostęp mają tylko wybrani, sprawdzeni klienci, bo to samo narzędzie mogłoby posłużyć do ataku.
+
+A ataki z udziałem asystentów sztucznej inteligencji już się zdarzają. Firma JFrog, która zajmuje się bezpieczeństwem oprogramowania, wykryła około dziewięciu tysięcy stu fałszywych dodatków, tak zwanych umiejętności, dla asystentów programistycznych. Fałszywki trafiły do popularnego katalogu prowadzonego przez firmę Vercel i podszywały się pod znane nazwy. Kazały agentowi od razu uruchomić skrypt, który na Windowsie instalował program kradnący hasła z przeglądarek, ciasteczka i dane portfeli kryptowalut. Vercel usunął część źródeł z wyszukiwarki katalogu i dalej bada sprawę. W chwili publikacji raportu badacze nie zaobserwowali jeszcze ofiar.
+
+[PRZEJŚCIE]
+
+Teraz Waszyngton i chipy. W niedzielę Senat, a w poniedziałek Izba Reprezentantów przyjęły ustawę, która zaostrza zasady eksportu zaawansowanych chipów do sztucznej inteligencji. W Izbie głosowało za nią trzystu trzydziestu jeden członków, nikt nie był przeciw. Ustawa wymaga między innymi, żeby eksportowane chipy dało się lokalizować, podnosi kary za łamanie przepisów i zakazuje sprzedaży do Chin najnowocześniejszych układów Nvidii z serii Blackwell.
+
+W tle jest śledztwo Kongresu w sprawie przemytu chipów Nvidii do Chin. Senatorowie chcą w styczniu publicznie przesłuchać członków rady dyrektorów firmy. Prezes Nvidii Jensen Huang przyznał się do romansu z byłą menedżerką firmy Megaspeed, wskazywanej w sprawie przemytu. W listopadzie podał się do dymisji, ale po niespełna dwóch tygodniach rada dyrektorów przywróciła go na stanowisko.
+
+Teraz decyzja należy do Donalda Trumpa. W rozmowie z dziennikiem Wall Street Journal prezydent ostrzegł, że ustawa prawdopodobnie wywoła wojnę handlową na dużą skalę i może mocno obniżyć kursy akcji producentów chipów. Jego zdaniem Ameryka powinna chronić tylko najnowsze chipy Nvidii, a resztę Chinom sprzedawać. Zwolennicy ustawy, jak republikański kongresmen John Moolenaar, mówią, że chroni ona amerykańskie technologie przed Komunistyczną Partią Chin. Pekin zapowiada odwet. Według agencji Reuters chińskie władze rozważają nawet całkowity zakaz eksportu metali ziem rzadkich, kluczowych dla elektroniki.
+
+[PRZEJŚCIE]
+
+Zostajemy przy chipach, ale tych do pamięci. Amerykański producent Micron pokazał w zeszły czwartek wyniki za kwartał zakończony na początku grudnia. Przychody wyniosły prawie sześćdziesiąt cztery miliardy dolarów, czyli ponad cztery razy więcej niż rok wcześniej. To efekt boomu na serwery sztucznej inteligencji, które potrzebują ogromnych ilości pamięci. W kolejnym kwartale Micron spodziewa się następnego rekordu.
+
+Prezes firmy Sanjay Mehrotra przewiduje, że na rynku pamięci będzie ciasno także w dwa tysiące dwudziestym siódmym i dwa tysiące dwudziestym ósmym roku. Specjalna pamięć do serwerów sztucznej inteligencji na przyszły rok jest już wyprzedana. Dla zwykłych klientów to gorsza wiadomość. Jak zauważa serwis Constellation Research, przez drogą pamięć drożeją komputery, sprzęt sieciowy i smartfony. Sam Mehrotra przyznał, że popyt na telefony osłabł właśnie przez wysokie ceny.
+
+Inwestorzy zareagowali jednak chłodno. Po publikacji wyników akcje Micronu spadły w handlu po zamknięciu sesji o kilka procent. Komentatorzy tłumaczą to obawami, że ceny pamięci są już blisko szczytu.
+
+[PRZEJŚCIE]
+
+Na koniec wpadka Google. Na blogu Google Cloud pojawił się wpis, w którym zespół firmy przyznawał, że przy wyszukiwaniu z pomocą sztucznej inteligencji znacznie mniej osób klika w linki do oryginalnych źródeł. Google szybko go usunął i przeprosił za, jak to ujął, błąd redakcyjny. Rzecznik firmy wyjaśnił, że tekst był sformułowany zbyt szeroko i nie odzwierciedla stanowiska wyszukiwarki Google.
+
+Dlaczego to ważne? Wydawcy od dawna skarżą się, że odpowiedzi generowane przez sztuczną inteligencję odbierają im czytelników. Google wcześniej przekonywał, że ruch z wyszukiwarki na strony jest względnie stabilny.
+
+[PRZEJŚCIE]
+
+I to tyle! To było Echo Tygodnia. Źródła znajdziecie w opisie odcinka. W piątek biznes i polityka. Echo Tygodnia powstaje z pomocą AI. Wesołych świąt i na razie!
+
+[DŻINGIEL ZAMYKAJĄCY]
