@@ -1,0 +1,51 @@
+[DŻINGIEL OTWIERAJĄCY]
+
+Hej, tu Echo Tygodnia! Jest czwartek, więc technologie i AI. Dziś: świąteczne włamanie do Google i kradzież kodu modeli Gemini, spór Elona Muska z firmą Anthropic i amerykańska ustawa o chipach, która wejdzie w życie bez podpisu prezydenta. Do tego szefowie firm sztucznej inteligencji wezwani do Kongresu, robot humanoidalny w pierwszych domach i matematyczna zagadka, którą być może rozwiązała maszyna. Lecimy!
+
+[PRZEJŚCIE]
+
+Zaczynamy od włamania, o którym Google poinformował we wtorek. W Wigilię i w pierwszy dzień świąt ktoś dostał się do chmurowego środowiska testowego, w którym firma sprawdza swoje modele Gemini. Według Google napastnik wykorzystał lukę związaną z danymi logowania jednego z pracowników. Skopiował kod dwóch modeli, Gemini cztery Hydrogen i Gemini cztery Carbon. Oba są już dostępne dla klientów.
+
+Google zapewnia, że nie widzi śladów manipulowania modelami ani dostępu do danych klientów, użytkowników czy danych treningowych. Nie ma też sygnałów, że napastnik dotarł do modeli, które jeszcze nie zadebiutowały. Firma zablokowała mu dostęp i współpracuje z organami ścigania. Sprawcy na razie nie wskazano.
+
+Spółka matka Google, Alphabet, zgłosiła incydent amerykańskiej komisji giełdowej jako istotny incydent cyberbezpieczeństwa. Nie wiadomo jednak, czy oprócz kodu wyciekły tak zwane wagi, czyli wyuczone liczby, dzięki którym model w ogóle działa. Google dodaje, że odnotował wiele prób skopiowania albo tak zwanej destylacji modeli, zarówno własnych, jak i konkurencji.
+
+[PRZEJŚCIE]
+
+I właśnie o destylację chodzi w kolejnej sprawie. Destylacja to trenowanie jednego modelu na odpowiedziach innego. Dziennik New York Times, powołując się na ponad tuzin obecnych i byłych pracowników, opisał, że inżynierowie SpaceX przez ponad rok po cichu używali modeli Claude firmy Anthropic, żeby ulepszać chatbota Grok. SpaceX jest dziś właścicielem firmy xAI, która tworzy Groka. Regulamin Anthropic zabrania używania jego modeli do trenowania konkurencji bez zgody.
+
+Według gazety jeden z projektów miał zebrać milion przykładów, w których Claude rozwiązuje trudne zadania programistyczne. Zatrzymał się na około stu tysiącach. Po skargach kierownictwa Anthropic w listopadzie pracownicy SpaceX i Tesli stracili dostęp do modeli Claude. Tesla odzyskała go po kilku dniach, ale osoby trenujące Groka, jak pisze dziennik, zostały odcięte na stałe.
+
+Elon Musk przedstawia to inaczej. Na platformie X napisał, że to nie Anthropic odciął jego firmy, tylko on sam odciął Anthropic, z powodu sporu o, jak to ujął, skażone dane. Nie zaprzeczył wprost, że odpowiedzi modeli Claude trafiły do treningu, ale stwierdził, że chodzi o znikomą liczbę przykładów. Dodał też, że Tesla podpisała w zeszłym tygodniu długoterminową umowę z Anthropic. Anthropic odmówił komentarza dziennikowi. Po publikacji akcje SpaceX spadły w środę o ponad trzy procent.
+
+[PRZEJŚCIE]
+
+Teraz chipy. Pamiętacie ustawę o eksporcie zaawansowanych chipów, o której mówiliśmy tydzień temu? Kongres przyjął ją jednogłośnie. W niedzielę Donald Trump napisał, że jej nie podpisze, bo uważa ją za niepotrzebną i szkodliwą dla relacji z Chinami. Nie zapowiedział jednak weta, więc ustawa wejdzie w życie bez jego podpisu.
+
+Ustawa zakazuje sprzedaży do Chin najnowocześniejszych chipów Nvidii z serii Blackwell. Wymaga też, żeby eksportowane chipy dało się lokalizować, i zaostrza kary za łamanie przepisów. Trump napisał, że Chiny zgodziły się wcześniej podwoić zakupy niektórych produktów rolnych, a teraz, jego słowami, to wszystko jest martwe. Pekin zapowiada odwet. Chińskie ministerstwo handlu zarzuca Stanom Zjednoczonym nadużywanie pojęcia bezpieczeństwa narodowego. Już wcześniej agencja Reuters donosiła, że Chiny rozważają ograniczenia eksportu metali ziem rzadkich.
+
+Chiny tymczasem rozwijają własne układy. We wtorek firma Moore Threads pokazała kartę graficzną z dziewięćdziesięcioma sześcioma gigabajtami pamięci. To trzy razy więcej niż w najmocniejszej konsumenckiej karcie Nvidii. Ceny ani niezależnych testów jeszcze nie ma. Serwis Notebookcheck przypomina, że poprzednik też dobrze wyglądał w specyfikacji, a w grach wypadał wyraźnie słabiej. Duża pamięć przydaje się za to do uruchamiania modeli sztucznej inteligencji na własnym komputerze.
+
+[PRZEJŚCIE]
+
+Zostajemy w Waszyngtonie. Dziewiątego lutego przed komisją energii i handlu Izby Reprezentantów mają stanąć szefowie pięciu wielkich firm sztucznej inteligencji. To Dario Amodei z Anthropic, Sundar Pichai z Google, Mark Zuckerberg z Mety, Sam Altman z OpenAI i Elon Musk ze SpaceX. Przesłuchanie ogłosił demokrata Frank Pallone, który ma je prowadzić. Jego zdaniem Amerykanie chcą, żeby Kongres ustalił zasady ruchu dla sztucznej inteligencji.
+
+Tymczasem głośno jest o nagraniu z udziałem Alexandra Wanga, szefa działu sztucznej inteligencji w Mecie. New York Times opublikował fragmenty jego prywatnej rozmowy z założycielami startupów na spotkaniu zorganizowanym latem przez fundusz Greenoaks. Wang mówił tam między innymi, że sztuczna inteligencja będzie lepiej od ludzi budować firmy. Według gazety użył też obraźliwego określenia wobec osób z niepełnosprawnością intelektualną. Wang przeprosił na platformie X. Napisał, że jego słowa były głupie i niewłaściwe, ale dodał, że gazeta wyrwała je z kontekstu. Fundusz Greenoaks twierdzi, że rozmowa była poufna i nagrano ją nielegalnie. Frank Pallone zapowiedział w reakcji, że Kongres jest gotów wprowadzić mocne i egzekwowalne zabezpieczenia.
+
+[PRZEJŚCIE]
+
+Teraz sprzęt, który trafia do domów. Kalifornijska firma łan eks zaczęła dostarczać humanoidalnego robota o nazwie Neo. Pierwsze egzemplarze dostają w okolicach San Francisco znajomi i rodziny pracowników, którzy złożyli zamówienia. W dwa tysiące dwudziestym siódmym roku przyjdzie kolej na programistów. Na szerszą sprzedaż nie podano jeszcze daty.
+
+Najważniejsza zmiana dotyczy samodzielności. Wcześniej ważną częścią produktu było zdalne sterowanie przez człowieka. Teraz firma twierdzi, że Neo działa sam, a model sterujący robotem pracuje na jego pokładzie, bez wysyłania danych do chmury. Przyznaje jednak, że skuteczność zależy od zadania i otoczenia. Zainteresowanie jest spore. W pierwszych pięciu dniach od otwarcia zamówień robota zarezerwowało ponad dziesięć tysięcy osób.
+
+[PRZEJŚCIE]
+
+Na koniec matematyka. W Boże Narodzenie anonimowy użytkownik serwisu GitHub opublikował dowód, który ma rozstrzygać dużą część programu Langlandsa. To zbiór przypuszczeń łączących różne działy matematyki, nazywany jej wielką teorią unifikacji. Według magazynu Scientific American dowód powstał z pomocą sztucznej inteligencji i liczy prawie sto gigabajtów kodu.
+
+Matematyk Andrew Sutherland z uczelni em aj ti prowadzi niezależny audyt, również wspierany przez sztuczną inteligencję. Do tej pory nie znalazł błędów, ale sprawdzanie trwa. Autor pozostaje nieznany. Dopóki weryfikacja się nie zakończy, to wciąż tylko zapowiedź, a nie potwierdzone odkrycie.
+
+[PRZEJŚCIE]
+
+I to tyle! To było Echo Tygodnia. Źródła znajdziecie w opisie odcinka. W piątek biznes i polityka. Echo Tygodnia powstaje z pomocą AI. Szczęśliwego Nowego Roku i na razie!
+
+[DŻINGIEL ZAMYKAJĄCY]

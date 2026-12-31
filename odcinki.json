@@ -546,6 +546,91 @@
           "https://www.xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/kalendarz-ekonomiczny-na-co-patrzec-w-ostatnim-tygodniu-roku"
         ]
       ]
+    },
+    {
+      "id": "2026-12-31-technologie-i-ai",
+      "number": 7,
+      "category": "Technologie i AI",
+      "title": "Kradzież kodu Gemini, spór Muska z Anthropic i ustawa o chipach",
+      "date": "2026-12-31T06:00:00+01:00",
+      "file": "odcinki/2026-12-31-technologie-i-ai.mp3",
+      "bytes": 6952377,
+      "duration": 434,
+      "summary": "Haker ukradł z Google kod dwóch modeli Gemini, a New York Times opisał, jak SpaceX trenował Groka na odpowiedziach modeli Claude, czemu Elon Musk częściowo zaprzecza. Do tego ustawa o eksporcie chipów wchodząca w życie bez podpisu Trumpa, nowa chińska karta graficzna, szefowie firm AI wezwani do Kongresu, robot Neo w pierwszych domach i anonimowy dowód z programu Langlandsa.",
+      "sources": [
+        [
+          "PBS NewsHour (AP): Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+          "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+        ],
+        [
+          "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        ],
+        [
+          "TNW: Google says a hacker stole Gemini 4 Carbon and Hydrogen code",
+          "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+        ],
+        [
+          "Electrek: Tesla lost Claude AI for days after SpaceX used it to train Grok (NYT)",
+          "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+        ],
+        [
+          "DailyAI: Anthropic cut off SpaceX after Claude was used to train Grok",
+          "https://dailyai.com/2026/12/anthropic-cuts-off-spacex-tesla-claude-grok-distillation/"
+        ],
+        [
+          "TNW: Musk disputes report on SpaceX's use of Claude to train Grok",
+          "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+        ],
+        [
+          "Yahoo Finance (Business Insider): Elon Musk says Tesla signed a long-term AI agreement with Anthropic",
+          "https://uk.finance.yahoo.com/news/elon-musk-says-tesla-signed-191126139.html"
+        ],
+        [
+          "Yahoo Finance: SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+          "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+        ],
+        [
+          "FOX 5 NY (AP): Trump says he won't sign new chip export bill, but he won't veto it either",
+          "https://www.fox5ny.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either.amp"
+        ],
+        [
+          "Archyde: China Prepares Measured Retaliation as US Chip Curbs Set to Take Effect",
+          "https://www.archyde.com/china-prepares-measured-retaliation-chip-curbs-take-effect/"
+        ],
+        [
+          "AJOT (Reuters): China weighs broader rare earth export curbs in showdown over US chip bill",
+          "https://www.ajot.com/news/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"
+        ],
+        [
+          "Notebookcheck: China unveils gaming GPU with 96 GB of VRAM, impressive but there's a catch",
+          "https://www.notebookcheck.net/China-unveils-gaming-GPU-with-96-GB-of-VRAM-impressive-but-there-s-a-catch.1491903.0.html"
+        ],
+        [
+          "House Energy and Commerce Democrats: Pallone Announces February 9 Hearing with AI CEOs",
+          "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        ],
+        [
+          "Fortune: Meta AI chief Alexandr Wang apologizes for leaked remarks",
+          "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/"
+        ],
+        [
+          "The AI Insider: 1X Begins Neo Humanoid Deliveries to Friends and Family, Plans Wider Rollout in 2027",
+          "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/"
+        ],
+        [
+          "Analytics India Magazine: 1X Ships First NEO Humanoid Robots to Homes",
+          "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027"
+        ],
+        [
+          "Scientific American: Was math's grand unified theory just solved by AI?",
+          "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        ],
+        [
+          "AI Weekly: MIT's Sutherland audits anonymous Langlands proof on GitHub",
+          "https://aiweekly.co/alerts/mits-sutherland-audits-anonymous-langlands-proof-on-github"
+        ]
+      ]
     }
   ]
 }
